@@ -1,0 +1,355 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-weight: 500;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.container {
+  width: 100%;
+  margin: auto;
+  max-width: 1224px;
+  padding: 0px 16px;
+}
+
+.logo {
+  width: 154px;
+  height: 20px;
+}
+
+header {
+  top: 0;
+  width: 100%;
+  height: 80px;
+  z-index: 100;
+  position: sticky;
+  background-color: #032541;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header div {
+  gap: 12px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+header nav {
+  gap: 12px;
+  display: flex;
+}
+
+.header-link p {
+  color: white;
+  cursor: pointer;
+}
+
+i {
+  color: white;
+}
+
+.language {
+  padding: 4px;
+  color: white;
+  transition: 0.2s;
+  border-radius: 2px;
+  border: 1px white solid;
+}
+
+.account {
+  width: 32px;
+  color: white;
+  display: flex;
+  max-height: 32px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(40, 153, 187, 0.788);
+}
+
+.header-div {
+  display: flex;
+}
+
+.header-link div {
+  top: 55px;
+  opacity:0;
+  display: none;
+  padding: 0 12px;
+  display: flex;
+  width: 100px;
+  border-radius: 4px;
+  position: absolute;
+  flex-direction: column;
+  background-color: white;
+}
+
+.movie div {
+  height: 140px;
+  padding: 12px;
+}
+
+.show div {
+  height: 160px;
+  padding: 12px;
+}
+
+.people div {
+  height: 40px;
+  padding: 12px;
+}
+
+.awards div {
+  height: 70px;
+  padding: 12px;
+}
+
+.more div {
+  height: 160px;
+  padding: 12px;
+}
+
+.header-nav-link {
+  color: #032541;
+  font-size: 12px;
+  width: 100px;
+  height: 30px;
+  margin-left: 8px;
+  text-decoration: none;
+}
+
+.header-link {
+  position: relative;
+}
+
+.header-div i,
+.header-div p {
+  cursor: pointer;
+}
+
+.language:hover {
+  color: #032541;
+  background-color: white;
+}
+
+.hero-banner {
+  width: 100%;
+  display: flex;
+  height: 360px;
+  color: white;
+  overflow: hidden;
+  position: relative;
+  flex-direction: column;
+  background-size: cover;
+  justify-content: center;
+  background-position: center;
+  transition: background-image 0.8s ease-in-out;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(3, 37, 65, 0.85) 0%,
+    rgba(1, 180, 228, 0.6) 100%
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 40px;
+}
+
+.hero-content h1 {
+  font-size: 3pc;
+  margin: 0;
+}
+
+.hero-content p {
+  font-size: 1.5pc;
+  margin-top: 10px;
+}
+
+.hero-controls {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  box-sizing: border-box;
+}
+
+.hero-controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.img {
+  width: 148px;
+  height: 222px;
+  border-radius: 4px;
+}
+
+#wrapper-trending-movies {
+  display: flex;
+  flex-direction: row;
+  overflow-x: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent;
+}
+
+#wrapper-trending-movies div {
+  margin: 12px;
+  font-size: 14px;
+}
+
+.trending-movies-btns {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-block: 1pc;
+}
+
+.trending-movies-btns div {
+  border-radius: 1pc;
+  width: 193px;
+  height: 28px;
+  border: 1px solid #032541;
+}
+
+.trending-movies-btn {
+  border: none;
+  cursor: pointer;
+}
+
+.one {
+  width: 82px;
+  height: 100%;
+  border-radius: 1pc;
+  color: #1ed5a9;
+  background-color: #032541;
+}
+
+.two {
+  width: 101px;
+  text-align: center;
+}
+
+.img-pop {
+  width: 300px;
+  height: 168px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.wrapper {
+  display: flex;
+  overflow-x: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent;
+}
+
+.wrapper div {
+  margin: 16px;
+}
+
+.wrapper div p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.latest-trailer-videos-wrapper  {
+    margin-block: 1.2pc;  
+    padding-top: 1.2pc;
+    color: white;
+    background-color: #032541; 
+}
+
+.popular-wrapper {
+  display: flex;
+  font-size: 14px;
+  gap: 24px;
+  overflow-x: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent;
+}
+
+#wrapper-trending-movies div {
+  cursor:pointer;
+}
+
+.wrapper div {
+  cursor:pointer;
+}
+
+.popular-wrapper div {
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 2pc;
+  padding-block: 3pc;
+  font-weight: 300;
+  background-color: #032541;
+}
+
+.footer-logo {
+  width: 130px;
+}
+
+.footer-start {
+  display: flex;
+}
+
+.footer-start div {
+  gap: 8px;
+  width: 100%;
+  display: flex;
+  color: white;
+  flex-direction: column;
+  /* justify-content: space-between; */
+}
+
+.footer_link {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.808);
+}
+
+.footer {
+  gap: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-end {
+  display: flex;
+  justify-content: center;
+}

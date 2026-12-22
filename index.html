@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>TMDB</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header">
+                <div>
+                    <img class="logo"
+                        src="https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
+                        alt="">
+                    <nav>
+                        <div class="header-link movie">
+                            <p>Movies</p>
+                            <div class="first-nav">
+                                <a class="header-nav-link" href="#">Popular</a>
+                                <a class="header-nav-link" href="#">Now playing</a>
+                                <a class="header-nav-link" href="#">Upcoming</a>
+                                <a class="header-nav-link" href="#">Top Rated</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link show">
+                            <p>TV Shows</p>
+                            <div class="second-nav">
+                                <a class="header-nav-link" href="#">Popular</a>
+                                <a class="header-nav-link" href="#">This week</a>
+                                <a class="header-nav-link" href="#">On TV</a>
+                                <a class="header-nav-link" href="#">Upcoming</a>
+                                <a class="header-nav-link" href="#">Top Rated</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link people">
+                            <p>People</p>
+                            <div class="third-nav">
+                                <a class="header-nav-link" href="#">Popular</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link awards">
+                            <p>Awards</p>
+                            <div class="fifth-nav">
+                                <a class="header-nav-link" href="#">Popular</a>
+                                <a class="header-nav-link" href="#">Upcoming</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link more">
+                            <p>More</p>
+                            <div class="sixth-nav">
+                                <a class="header-nav-link" href="#">Discussions</a>
+                                <a class="header-nav-link" href="#">Leaderboard</a>
+                                <a class="header-nav-link" href="#">Support</a>
+                                <a class="header-nav-link" href="#">API documentation</a>
+                                <a class="header-nav-link" href="#">API for Bussines</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+                <div class="header-div">
+                    <i class="fa-solid fa-plus"></i>
+                    <p class="language">ENG</p>
+                    <i class="fa-solid fa-bell"></i>
+                    <div class="account">
+                        <p>K</p>
+                    </div>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="hero-banner" id="heroBanner">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="main">
+                            <h1>Welcome.</h1>
+                            <p>Millions of movies, TV shows and people to discover. Explore now.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-controls">
+                    <button id="prevBtn"><i class="fa-solid fa-angle-left"></i></button>
+                    <span id="movieTitle">Lioness</span>
+                    <button id="nextBtn"><i class="fa-solid fa-angle-right"></i></button>
+                </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="trending-movies">
+                    <div class="trending-movies-btns">
+                        <h1>Trending</h1>
+                        <div>
+                            <button class="trending-movies-btn one" id="one" onclick="btnOne">Today</button>
+                            <button class="trending-movies-btn two" id="two" onclick="btnTwo">This week</button>
+                        </div>
+                    </div>
+                    <div id="wrapper-trending-movies"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-trailer-videos-wrapper">
+            <div class="container">
+                <div class="lateset-trailer-wrapper">
+                    <h2>Latest Trailer</h2>
+                    <div class="wrapper"></div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="popular-videos-wrapper">
+                    <h1>What's Popular</h1>
+                    <div class="popular-wrapper" id="popular-wrapper">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer">
+                <div class="footer-start">
+                    <div>
+                        <img class="footer-logo" src="https://www.themoviedb.org/assets/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg" alt="">
+                    </div>
+                    <div>
+                        <h1>THE BASIC</h1>
+                        <a href="#" class="footer_link">About TMDB</a>
+                        <a href="#" class="footer_link">Contact Us</a>
+                        <a href="#" class="footer_link">API Documentation</a>
+                        <a href="#" class="footer_link">API for Bussines</a>
+                        <a href="#" class="footer_link">System Status</a>
+                    </div>
+                     <div>
+                        <h1>GET INVOLVED</h1>
+                        <a href="#" class="footer_link">Contribution Bible</a>
+                        <a href="#" class="footer_link">Add New Movie</a>
+                        <a href="#" class="footer_link">Add New TV Show</a>
+                    </div>
+                    <div>
+                        <h1>COMUNITY</h1>
+                        <a href="#" class="footer_link">Guidelines</a>
+                        <a href="#" class="footer_link">Discussion</a>
+                        <a href="#" class="footer_link">Leaderboard</a>
+                        <a href="#" class="footer_link">Support forums</a>
+                    </div>
+                    <div>
+                        <h1>LEGAL</h1>
+                        <a href="#" class="footer_link">API Terms of Use</a>
+                        <a href="#" class="footer_link">Privacy Policy</a>
+                        <a href="#" class="footer_link">DMCA Policy</a>
+                        <a href="#" class="footer_link">Terms of Use</a>
+                    </div>
+                </div>
+                <div class="footer-end">
+                    <a href="">Your Privacy Choices</a>
+                </div>
+                <div class="footer-end">
+                    <input type="text">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>
