@@ -360,6 +360,12 @@ footer {
 }
 
 .footer-end input {
+  color: white;
+  padding: 4px 24px;
   background: transparent;
   border: 1px solid white;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
 }
