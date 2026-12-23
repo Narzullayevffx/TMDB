@@ -353,3 +353,13 @@ footer {
   display: flex;
   justify-content: center;
 }
+
+.footer-end a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-end input {
+  background: transparent;
+  border: 1px solid white;
+}
