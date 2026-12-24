@@ -156,7 +156,3 @@ fetch(urlPopular, optionsPopular)
         </div>`
     })
   });
-
-// fetch("https://api.themoviedb.org/3/person/popular?api_key=be13046c55d91a635870edbb16ec44e8")
-//   .then(res => res.json())
-//   .then(json => console.log(json));
