@@ -38,9 +38,9 @@ const nextBtn = document.getElementById("nextBtn");
 let currentIndex = 0;
 
 function updateBanner(index) {
-  banner.style.backgroundImage = `url('${images[index].image}')`;
-  title.textContent = images[index].title;
-}
+  banner.style.backgroundImage = `url("${images[index].image}")`;
+  title.textContent = images[index].title; 
+};
 
 function nextSlide() {
   currentIndex = (currentIndex + 1);
@@ -90,13 +90,14 @@ fetch(url, options)
   .then((json) => {
     const { results: res } = json;
 
-    res.map((e) => {
-      trendingMovies.innerHTML += `  <div>
-            <img class="img" src="https://image.tmdb.org/t/p/w1280${e.poster_path}"></img>
-            <p>${e.title}</p>
-            </div>`
-    });
+  res.forEach((e) => {
+  trendingMovies.innerHTML += `
+    <div onclick="window.location.href='../movie/movie.html?id=${e.id}'">
+      <img class="img" src="https://image.tmdb.org/t/p/w1280${e.poster_path}">
+      <p>${e.title}</p>
+    </div>`;
   });
+});
 
 
 
@@ -124,12 +125,12 @@ fetch(url1, options1)
   .then((json) => {
     const { results: res } = json;
     res.forEach((e) => {
-      wrapper.innerHTML += `<div>
-            <img class="img-pop" src="https://image.tmdb.org/t/p/w1280${e.backdrop_path}"></img>
-            <p>${e.title}</p>
-            </div>
-            `;
-    });
+  wrapper.innerHTML += `
+    <div onclick="window.location.href='../movie/movie.html?id=${e.id}'">
+      <img class="img-pop" src="https://image.tmdb.org/t/p/w1280${e.backdrop_path}">
+      <p>${e.title}</p>
+    </div>`;
+  });
 });
 
 
@@ -149,10 +150,11 @@ fetch(urlPopular, optionsPopular)
   .then(res => res.json())
   .then(json => {
     const { results: res } = json;
-    res.map((e)=> {
-      popularWrapper.innerHTML +=`<div>
-          <img class="img" src="https://image.tmdb.org/t/p/w1280${e.poster_path}">
-          <p>${e.title}</p>
-        </div>`
-    })
+    res.forEach((e) => {
+  popularWrapper.innerHTML += `
+    <div onclick="window.location.href='../movie/movie.html?id=${e.id}'">
+      <img class="img" src="https://image.tmdb.org/t/p/w1280${e.poster_path}">
+      <p>${e.title}</p>
+    </div>`;
+    });
   });

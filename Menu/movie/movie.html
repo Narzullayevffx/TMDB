@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="movie.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+  <header>
+        <div class="container">
+            <div class="header">
+                <div>
+                    <img class="logo"
+                        src="https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg"
+                        alt="">
+                    <nav>
+                        <div class="header-link movie">
+                            <p>Movies</p>
+                            <div class="first-nav">
+                                <a class="header-nav-link" href="https://www.themoviedb.org/movie">Popular</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/movie/now-playing?view=calendar">Now playing</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/movie/upcoming?view=calendar">Upcoming</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/movie/top-rated">Top Rated</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link show">
+                            <p>TV Shows</p>
+                            <div class="second-nav">
+                                <a class="header-nav-link" href="https://www.themoviedb.org/tv">Popular</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/tv/airing-today">This week</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/tv/on-the-air">On TV</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/tv/upcoming?view=calendar">Upcoming</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/tv/top-rated">Top Rated</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link people">
+                            <p>People</p>
+                            <div class="third-nav">
+                                <a class="header-nav-link" href="https://www.themoviedb.org/person">Popular</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link awards">
+                            <p>Awards</p>
+                            <div class="fifth-nav">
+                                <a class="header-nav-link" href="https://www.themoviedb.org/award">Popular</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/award/upcoming">Upcoming</a>
+                            </div>
+                        </div>
+
+                        <div class="header-link more">
+                            <p>More</p>
+                            <div class="sixth-nav">
+                                <a class="header-nav-link" href="https://www.themoviedb.org/discuss">Discussions</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/leaderboard">Leaderboard</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/talk">Support</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/talk">API documentation</a>
+                                <a class="header-nav-link" href="https://www.themoviedb.org/api-for-business">API for Business</a>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+                <div class="header-div">
+                    <i class="fa-solid fa-plus"></i>
+                    <p class="language">ENG</p>
+                    <i class="fa-solid fa-bell"></i>
+                    <div class="account">
+                        <p>K</p>
+                    </div>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+<div class="movie-wrapper">
+    <div class="container">
+        <div class="movie-box">
+            <div class="poster-image">
+                <a href="../main/index.html" id="back">&ltBack</a>
+                <img id="poster" alt="">
+            </div>
+            <div class="info">
+                <h1 id="title"></h1>
+                <p id="genres"></p>
+
+                <div class="div">
+                    <div class="user-score"><div>67%</div></div>
+                    <p>User <br> score</p>
+                    <button class="movie-button" type="button">What'syour Vibe?</button>
+                </div>
+                <div class="div">
+                    <i class="fa-solid fa-square-plus"></i>
+                    <i class="fa-solid fa-heart"></i>
+                    <i class="fa-solid fa-bookmark"></i>
+                    <button class="trailer-button" type="button">Play Trailer</button>
+                </div>
+
+                <p id="overview"></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
