@@ -178,15 +178,6 @@ i {
     font-size: 20px;
 }
 
-#back {
-    color: rgba(255, 255, 255, 0.828);
-    text-decoration: none;
-}
-
-#back:hover {
-    text-decoration: underline;
-}
-
 .overview-txt {
     font-size: 24px;
 }
@@ -253,4 +244,109 @@ i {
 
 .trailer-button:hover {
     background-color: #083050;
+}
+
+main section {
+  width: 250%;
+  margin-block: 24px;
+}
+
+.avengers {
+  width: 100%;
+  padding: 18px;
+  height: 200px;
+  color: white;
+  line-height: 1.5;
+  border-radius: 8px;
+  background-image: linear-gradient(to right, #0f2236 0%, color-mix(in srgb, #032541 60%, transparent) 100%), url('https://media.themoviedb.org/t/p/w1440_and_h320_multi_faces/2UNUv4NJdC36E5myDHACBJ99EwL.jpg');
+}
+
+main {
+  display: flex;
+}
+
+aside {
+  width: 100%;
+}
+
+.aside {
+  color: black;
+}
+
+.aside p {
+  line-height: 2;
+  margin-block: 12px;
+}
+
+.btn {
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.1s;
+  margin-block: 8px;
+  padding: 8px 18px;
+  border-radius: 18px;
+  background-color: #202020;
+}
+
+.btn:hover {
+  background-color: #101010;
+}
+
+
+
+footer {
+  margin-top: 2pc;
+  padding-block: 3pc;
+  font-weight: 300;
+  background-color: #032541;
+}
+
+.footer-logo {
+  width: 130px;
+}
+
+.footer-start {
+  display: flex;
+}
+
+.footer-start div {
+  gap: 8px;
+  width: 100%;
+  display: flex;
+  color: white;
+  flex-direction: column;
+}
+
+.footer_link {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.808);
+}
+
+.footer {
+  gap: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-end {
+  display: flex;
+  justify-content: center;
+}
+
+.footer-end a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-end input {
+  color: white;
+  padding: 4px 24px;
+  background: transparent;
+  border: 1px solid white;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
 }

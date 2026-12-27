@@ -36,6 +36,7 @@ const headerTitle = document.querySelector("title");
 
 const title = document.getElementById("title");
 const genres = document.getElementById("genres");
+  const tagline = document.getElementById("tagline");
 const overview = document.getElementById("overview");
 const release = document.getElementById("release");
 const rating = document.getElementById("rating");
@@ -44,7 +45,6 @@ if(movie.title) {
   headerTitle.textContent = `${movie.title}`;
 } else {
   headerTitle.textContent = `TMDB`;
-
 }
 
 if (movie.title) {
@@ -63,6 +63,13 @@ if (movie.overview) {
   overview.textContent = "No overview";
 }
 
+  if (movie.tagline) {
+    tagline.textContent = movie.tagline;
+    tagline.style.color = "gray";
+  } else {
+
+  }
+
   if (movie.poster_path) {
     document.getElementById("poster").src = `https://image.tmdb.org/t/p/w1280${movie.poster_path}`;
   }
@@ -77,3 +84,36 @@ if (movie.overview) {
 }
 
 loadMovie();
+
+async function loadAside() {
+  const status = document.querySelector(".status");
+  const lang = document.querySelector(".lang");
+  const budget = document.querySelector(".budget");
+  const revenue = document.querySelector(".revenue");
+
+  const res = await fetch(
+    `https://api.themoviedb.org/3/movie/${movieId}?language=en-US&append_to_response=videos`,
+    { method: "GET", headers: header },
+  );
+  const movie = await res.json();
+
+  if (movie.status) {
+    status.innerHTML = `Status <br> ${movie.status}`;
+  }
+
+  if (movie.original_language) {
+    lang.innerHTML = `Original Language <br> ${movie.original_language}`;
+  }
+
+  if (movie.budget) {
+    budget.innerHTML = `Budget <br> $${movie.budget}`;
+  }
+
+  if (movie.revenue) {
+    revenue.innerHTML = `Revenue <br> $${movie.revenue}`;
+  } else {
+    revenue.innerHTML = ``;
+  }
+}
+
+loadAside();
