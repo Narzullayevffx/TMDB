@@ -116,4 +116,145 @@ async function loadAside() {
   }
 }
 
+const shortcut = document.getElementById("shortcut").href = `https://www.themoviedb.org/movie/${movieId}`;
+const report = document.getElementById("report").href = `https://www.themoviedb.org/movie/${movieId}/report`;
+
+
 loadAside();
+
+async function acters() {
+  const url = `https://api.themoviedb.org/3/movie/${movieId}/credits?language=en-US`;
+  const options = {
+    method: 'GET',
+    headers: {
+      accept: 'application/json',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiZTEzMDQ2YzU1ZDkxYTYzNTg3MGVkYmIxNmVjNDRlOCIsIm5iZiI6MTc5NzgzNDAxMi42MDA5OTk4LCJzdWIiOiI2YjI4YzUxY2U1YzY2Yzg0MWJjOTQ1MDkiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.s-L0RjVY_ZJRvYiaTGi2Vs7b7ScZxidIAGAHw_kF-Lg'
+    }
+  };
+
+  fetch(url, options)
+    .then(res => res.json())
+    .then(json => {
+      const actersWrapper = document.querySelector(".acters");
+      const { cast } = json;
+
+      cast.forEach(e => {
+        console.log(e);
+        actersWrapper.innerHTML += `
+          <div class="acter">
+            <img class="acter-img" src="https://image.tmdb.org/t/p/w1280${e.profile_path}" alt="">
+            <p class="acter-name">${e.name}</p>
+            <p class="acter-character">${e.character}</p>
+          </div>
+        `;
+      });
+
+    });
+};
+
+acters();
+
+const movieAward = document.querySelector(".award");
+
+async function award() {
+  const url = `https://www.themoviedb.org/movie/${movieId}/awards`;
+
+  movieAward.addEventListener("click", () => {
+    window.open(url);
+  });
+
+}
+
+award();
+
+async function loadKeywords() {
+  const url = `https://api.themoviedb.org/3/movie/${movieId}/keywords`;
+  const options = {
+    method: 'GET',
+    headers: {
+      accept: 'application/json',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiZTEzMDQ2YzU1ZDkxYTYzNTg3MGVkYmIxNmVjNDRlOCIsIm5iZiI6MTc5NzgzNDAxMi42MDA5OTk4LCJzdWIiOiI2YjI4YzUxY2U1YzY2Yzg0MWJjOTQ1MDkiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.s-L0RjVY_ZJRvYiaTGi2Vs7b7ScZxidIAGAHw_kF-Lg'
+    }
+  };
+
+  await fetch(url, options)
+    .then(res => res.json())
+    .then(json => {
+      const keywordsWrapper = document.querySelector(".keywords");
+      const { keywords } = json;
+
+      keywords.forEach(e => {
+        console.log(e);
+        keywordsWrapper.innerHTML += `
+          <span class="keyword">${e.name}</span>
+        `;
+
+      });
+    });
+
+}
+
+loadKeywords();
+
+const recommendationsWrapper = document.querySelector(".recommendations");
+const recommendationsDiv = document.querySelector(".recommendations-div");
+const recommendationsTxt = document.querySelector(".recommendations-txt");
+
+
+async function loadRecommendations() {
+    const res = await fetch(
+    `https://api.themoviedb.org/3/movie/${movieId}?language=en-US&append_to_response=videos`,
+    { method: "GET", headers: header },
+  );
+  const movie = await res.json();
+
+  const url = `https://api.themoviedb.org/3/movie/${movieId}/recommendations?language=en-US&page=1`;
+const options = {
+  method: 'GET',
+  headers: {
+    accept: 'application/json',
+    Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiZTEzMDQ2YzU1ZDkxYTYzNTg3MGVkYmIxNmVjNDRlOCIsIm5iZiI6MTc5NzgzNDAxMi42MDA5OTk4LCJzdWIiOiI2YjI4YzUxY2U1YzY2Yzg0MWJjOTQ1MDkiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.s-L0RjVY_ZJRvYiaTGi2Vs7b7ScZxidIAGAHw_kF-Lg'
+  }
+};
+
+await fetch(url, options)
+  .then(res => res.json())
+  .then(json => {
+    const { results } = json;
+
+    recommendationsTxt.innerHTML += `If you liked <span>${movie.title},</span> you might also like...`; 
+
+    results.forEach(e => {
+      recommendationsDiv.innerHTML += `
+         <div class="recommendation">
+          <img class="recommendation-img" src="https://image.tmdb.org/t/p/w1280${e.backdrop_path}" alt="">
+          <p class="recommendation-title">${e.title}</p>
+        </div>
+      `;
+    });
+  });
+};
+
+loadRecommendations();
+
+const partTitle = document.querySelector(".part-title");
+const partText = document.querySelector(".part-text");
+const partWrapper = document.querySelector(".part");
+
+
+function part() {
+  const url = `https://api.themoviedb.org/3/movie/${movieId}?language=en-US&append_to_response=videos`;
+  const options = {
+    method: 'GET',
+    headers: {
+      accept: 'application/json',
+      Authorization: 'Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiZTEzMDQ2YzU1ZDkxYTYzNTg3MGVkYmIxNmVjNDRlOCIsIm5iZiI6MTc5NzgzNDAxMi42MDA5OTk4LCJzdWIiOiI2YjI4YzUxY2U1YzY2Yzg0MWJjOTQ1MDkiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.s-L0RjVY_ZJRvYiaTGi2Vs7b7ScZxidIAGAHw_kF-Lg'
+    }
+  };
+  fetch(url, options)
+  .then(res => res.json)
+  .then(json => console.log(json));
+};
+
+part();
+

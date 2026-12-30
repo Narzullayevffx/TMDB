@@ -247,16 +247,22 @@ i {
 }
 
 main section {
-  width: 250%;
+  width: 78%;
   margin-block: 24px;
 }
 
-.avengers {
+.about {
+  display: flex;
+  flex-direction: column;
+}
+
+.part {
   width: 100%;
   padding: 18px;
   height: 200px;
   color: white;
   line-height: 1.5;
+  margin-block: 18px;
   border-radius: 8px;
   background-image: linear-gradient(to right, #0f2236 0%, color-mix(in srgb, #032541 60%, transparent) 100%), url('https://media.themoviedb.org/t/p/w1440_and_h320_multi_faces/2UNUv4NJdC36E5myDHACBJ99EwL.jpg');
 }
@@ -266,7 +272,7 @@ main {
 }
 
 aside {
-  width: 100%;
+  width: 22%;
 }
 
 .aside {
@@ -349,4 +355,111 @@ footer {
 
 .footer-link:hover {
   text-decoration: underline;
+}
+
+.acter-img {
+  width: 138px;
+  width: 174px;
+  border-radius: 8px;
+}
+
+.acters {
+  width: 100%;
+  gap: 12px;
+  display: flex;
+  overflow-x: scroll;
+  margin-block: 18px;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent;
+}
+
+.acter-character {
+  color: gray;
+}
+
+.cast {
+  margin-bottom: 8px;
+  color: black;
+  text-decoration: underline;
+}
+
+.cast:hover {
+  opacity: 0.8;
+}
+
+.award {
+  gap: 12px;
+  width: 100%;
+  color:white;
+  display: flex;
+  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-block: 18px;
+  align-items: center;
+  background-color:#032541;
+}
+
+.keywords {
+  gap: 12px; 
+  display:block;
+  line-height: 2;
+  color: black;
+}
+
+.keyword {
+  color: black; 
+  padding: 4px 8px;
+  border-radius: 4px;
+  background-color: rgba(160, 157, 157, 0.898);
+}
+
+.recommendations span {
+  color: gray;
+}
+
+.recommendation-img {
+  width: 250px;
+  border-radius:8px;
+}
+
+.recommendations-div {
+  gap:8px;
+  display: flex;
+  overflow-x:scroll;
+  flex-direction: row;
+  scrollbar-width: thin;
+  scrollbar-color: grey transparent;
+}
+
+.recommendations-txt {
+  font-size: 28px;
+}
+
+.recommendation {
+  cursor:pointer;
+  margin: 8px;
+}
+
+.recommendation-title:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.edit {
+  border:none;
+  color:white;
+  width: 40%;
+  padding: 8px 16px;
+  border-radius: 18px;
+  background-color: #032541;
+}
+
+#shortcut, #report {
+  color: gray;
+  text-decoration: underline;
+}
+
+#shortcut:hover, #report:hover {
+  opacity: 0.8;
 }

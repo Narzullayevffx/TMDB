@@ -126,7 +126,7 @@ fetch(url1, options1)
     const { results: res } = json;
     res.forEach((e) => {
   wrapper.innerHTML += `
-    <div onclick="window.location.href='../movie/movie.html?id=${e.id}'">
+    <div id="wrapper-image" onmouseover="this.style.background = "url('https://image.tmdb.org/t/p/w1280${e.backdrop_path}')" onclick="window.location.href='../movie/movie.html?id=${e.id}'">
       <img class="img-pop" src="https://image.tmdb.org/t/p/w1280${e.backdrop_path}">
       <p>${e.title}</p>
     </div>`;
