@@ -326,15 +326,23 @@ footer {
 }
 
 .footer-start {
+  gap: 18px;
   display: flex;
 }
 
-.footer-start div {
+.footer-start-wrapper div {
   gap: 8px;
   width: 100%;
   display: flex;
   color: white;
   flex-direction: column;
+}
+
+.footer-start-wrapper {
+  display: flex;
+  gap:32px;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 .footer_link {
@@ -368,4 +376,82 @@ footer {
 
 .footer-link:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 1100px) {
+  .footer-div h1 {
+    font-size: 16px;
+  }
+  .footer-div a {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .footer-div h1 {
+    font-size: 16px;
+  }
+
+  .footer-div a {
+    font-size: 12px;
+  }
+
+  header .awards {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  header .people {
+    display: none;
+  }
+
+  .footer-start-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+  }
+
+  .footer-start {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 650px) {
+  header .show {
+    display: none;
+  }
+
+  .footer-start {
+    gap: 32px;
+    display: flex;
+    flex-direction: column;
+  }
+
+}
+
+
+footer {
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  header .more {
+    display: none;
+  }
+
+}
+
+@media (max-width: 450px) {
+  .plus, .bell {
+    display: none;
+  }
+
+  .logo {
+  width: 120px;
+}
+
+.account {
+display: none;
+}
 }
