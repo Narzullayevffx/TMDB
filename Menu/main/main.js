@@ -73,8 +73,8 @@ function resetTimer() {
 
 
 const trendingMovies = document.getElementById("wrapper-trending-movies");
-const buttonTrendingTodayOne = document.querySelector("one");
-const buttonTrendingTodayTwo = document.querySelector("Two");
+const buttonTrendingTodayOne = document.querySelector("#one");
+const buttonTrendingTodayTwo = document.querySelector("#two");
 
 const url = 'https://api.themoviedb.org/3/trending/movie/day?language=en-US';
 const options = {
@@ -99,14 +99,23 @@ fetch(url, options)
   });
 });
 
+function btnOne() {
+  buttonTrendingTodayTwo.style.color = "#000000";
+  buttonTrendingTodayTwo.style.backgroundColor = "transparent";
+  buttonTrendingTodayOne.style.color = "#1ed5a9";
+  buttonTrendingTodayOne.style.backgroundColor = "#032541";
+}
 
+btnOne();
 
-const btnTwo = function btnTwo() {
+function btnTwo() {
   buttonTrendingTodayOne.style.color = "#000000";
   buttonTrendingTodayOne.style.backgroundColor = "transparent";
   buttonTrendingTodayTwo.style.color = "#1ed5a9";
   buttonTrendingTodayTwo.style.backgroundColor = "#032541";
 }
+
+btnTwo();
 
 const wrapper = document.querySelector(".wrapper");
 
