@@ -78,9 +78,6 @@ if (movie.overview) {
   if (movie.backdrop_path) {
     const movieWrapper = document.querySelector(".movie-wrapper").style.background = `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://image.tmdb.org/t/p/w1280${movie.backdrop_path})`;
   }
-
-    console.log(movie);
-  
 }
 
 loadMovie();
@@ -139,7 +136,6 @@ async function acters() {
       const { cast } = json;
 
       cast.forEach(e => {
-        console.log(e);
         actersWrapper.innerHTML += `
           <div class="acter">
             <img class="acter-img" src="https://image.tmdb.org/t/p/w1280${e.profile_path}" alt="">
@@ -184,7 +180,6 @@ async function loadKeywords() {
       const { keywords } = json;
 
       keywords.forEach(e => {
-        console.log(e);
         keywordsWrapper.innerHTML += `
           <span class="keyword">${e.name}</span>
         `;
@@ -252,8 +247,12 @@ function part() {
     }
   };
   fetch(url, options)
-  .then(res => res.json)
-  .then(json => console.log(json));
+  .then(res => res.json())
+  .then(json => {console.log(json)
+    const { belongs_to_collection: collection } = json;
+    partWrapper.style.background = `linear-gradient(to right, #0f2236 0%, color-mix(in srgb, #032541 60%, transparent) 100%), url('https://media.themoviedb.org/t/p/w1280${collection.backdrop_path}')`;
+    partTitle.textContent = collection.name;
+  });
 };
 
 part();

@@ -264,7 +264,6 @@ main section {
   line-height: 1.5;
   margin-block: 18px;
   border-radius: 8px;
-  background-image: linear-gradient(to right, #0f2236 0%, color-mix(in srgb, #032541 60%, transparent) 100%), url('https://media.themoviedb.org/t/p/w1440_and_h320_multi_faces/2UNUv4NJdC36E5myDHACBJ99EwL.jpg');
 }
 
 main {
@@ -299,8 +298,6 @@ aside {
   background-color: #101010;
 }
 
-
-
 footer {
   margin-top: 2pc;
   padding-block: 3pc;
@@ -314,9 +311,10 @@ footer {
 
 .footer-start {
   display: flex;
+  justify-content: space-around;
 }
 
-.footer-start div {
+.footer-start-wrapper div {
   gap: 8px;
   width: 100%;
   display: flex;
@@ -324,9 +322,19 @@ footer {
   flex-direction: column;
 }
 
+.footer-start-wrapper {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
 .footer_link {
   text-decoration: none;
   color: rgba(255, 255, 255, 0.808);
+}
+
+.footer-link:hover {
+  text-decoration: underline;
 }
 
 .footer {
@@ -352,11 +360,6 @@ footer {
   background: transparent;
   border: 1px solid white;
 }
-
-.footer-link:hover {
-  text-decoration: underline;
-}
-
 .acter-img {
   width: 138px;
   width: 174px;
@@ -449,7 +452,7 @@ footer {
 .edit {
   border:none;
   color:white;
-  width: 40%;
+  width:100%;
   padding: 8px 16px;
   border-radius: 18px;
   background-color: #032541;
@@ -462,4 +465,207 @@ footer {
 
 #shortcut:hover, #report:hover {
   opacity: 0.8;
+}
+
+.edit-buttons {
+  gap:12px;
+  display: grid;
+  margin-block: 12px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 1100px) {
+  .footer-div h1 {
+    font-size: 16px;
+  }
+  .footer-div a {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 880px) {
+  .keywords {
+    font-size: 14px;
+  }
+
+  .edit {
+    width: 100%;
+  font-size: 12px;
+}
+
+}
+
+@media (max-width: 800px) {
+  #title {
+    font-size: 32px;
+  }
+
+  #overview {
+    font-size: 16px;
+  }
+
+  #overview h1 {
+    font-size: 24px;
+  }
+
+  #poster {
+    width: 200px;
+    height: 300px;
+  }
+
+  .keyword {
+    font-size: 12px;
+  }
+
+  aside p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-div h1 {
+    font-size: 16px;
+  }
+
+  .footer-div a {
+    font-size: 12px;
+  }
+
+  header .awards {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  header .people {
+    display: none;
+  }
+
+  .footer-start-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+  }
+
+  .footer-start {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 650px) {
+  header .show {
+    display: none;
+  }
+
+  .footer-start {
+    gap: 32px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #title{
+    font-size: 28px;
+  }
+
+  #overview {
+    font-size: 14px;
+  }
+
+  #overview h1 {
+    font-size:22px;
+  }
+
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  main section {
+    width: 100%;
+  }
+
+  aside {
+    width: 100%;
+  }
+
+  .edit-buttons {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+footer {
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  header .more {
+    display: none;
+  }
+
+  .recommendations-txt {
+    font-size: 24px;
+  }
+
+  .main h1 {
+    font-size: 24px;
+  }
+  .main p {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 550px) {
+  .movie-box {
+    display: flex;
+    padding-block: 16px;
+    flex-direction: column;
+  }
+
+  .edit-buttons {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .edit {
+    width: 30%;
+  }
+}
+
+@media (max-width: 450px) {
+  .plus, .bell {
+    display: none;
+  }
+
+  .logo {
+  width: 120px;
+}
+
+.account {
+  display: none;
+}
+
+  .header-div i {
+    display: none;
+}
+
+}
+
+
+@media (max-width: 370px) {
+  .footer-start {
+    text-align: center;
+  }
+  .footer-start-wrapper {
+    text-align: center;
+    grid-template-columns: 1fr;
+  }
+  .language {
+    width: 36px;
+    font-size: 12px;
+  }
+
 }

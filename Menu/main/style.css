@@ -262,8 +262,8 @@ i {
 .two {
   height: 100%;
   width: 101px;
-  border-radius: 1pc;
   text-align: center;
+  border-radius: 1pc;
 }
 
 .img-pop {
@@ -329,8 +329,8 @@ footer {
 }
 
 .footer-start {
-  gap: 32px;
   display: flex;
+  justify-content: space-around;
 }
 
 .footer-start-wrapper div {
@@ -378,6 +378,10 @@ footer {
   padding: 4px 24px;
   background: transparent;
   border: 1px solid white;
+}
+
+.footer-div h1 {
+  font-size: 18px;
 }
 
 @media (max-width: 1100px) {
